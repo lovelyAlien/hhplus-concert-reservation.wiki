@@ -73,5 +73,5 @@
 </details>
 
 ## ERD
-![콘서트 예약](https://github.com/user-attachments/assets/00488471-d542-42ce-bcd1-cc811be1989c)
+![콘서트 예약 (1)](https://github.com/user-attachments/assets/ba1b7906-d1d2-486a-970d-2a63118e311a)
 
